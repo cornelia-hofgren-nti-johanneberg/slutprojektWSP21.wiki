@@ -1,0 +1,2 @@
+2021-03-11 
+Idag har jag försökt lösa ett problem med att sidan inte uppdateras när jag uppdaterar koden. Jag har även lagt in förberedande kod till att lägga in bilder som kommer behövas till inläggen och kod till users inlogg mm. 
