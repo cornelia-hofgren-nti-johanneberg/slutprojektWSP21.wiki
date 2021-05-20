@@ -18,3 +18,6 @@ Idag har jag gjort så det syns på recepten att man har likeat dem så man kan 
 
 2021-04-20
 Idag har jag gjort inlogg så det fungerar att logga in och logga ut som användare och även sett till att det sparas när man uppdaterar sidan med hjälp av sessions. Jag har också lagt till en adminfunktion som gör att man kan lägga till recept från sidan och slipper göra det i databasen mauellt.
+
+2021-05-20
+Jag har gjort så man kan updatera och ta bort recept om man är admin. Skapat update och delete funktioner i model. Har även gjort post i app.rb och även där man kan få felmeddelande om man inteär inloggad och försöker ta sig till admin-funktionen. jag stötte på problem för någre veckor sen med att det inte gick att lägga till recept, de la sig bara i db. men det löste dig, berodde på count likes som låg i den långa strängen som lägger till recepten behövde ha en outer left join. 
